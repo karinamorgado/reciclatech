@@ -1,0 +1,130 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+:root{
+    --background: #ffffff;
+    --fundo_caixas: #F3F5F8;
+    --titulo: #1F2937;
+    --subtitulo: #4b5563;
+    --contorno: #16A34A;
+    --botao: #21C05C;
+    --circulo_N:#2563EB;
+    --borda: #B4AEAE;
+}
+
+body{
+    background-color: var(--background);
+}
+
+.navegacao{
+    display: flex;
+    justify-content: space-between;
+    margin: 31px 39px 0px 37px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--borda);
+}
+
+.logo{
+    display: flex;
+    gap: 10px;
+}
+
+.logo h1{
+    color: var(--titulo);
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    align-self: center
+}
+
+.logo img{
+    align-self: center    
+}
+
+.links_navegacao{
+    display: flex;
+    gap: 33px;
+    align-self: center;
+}
+
+.links_navegacao a{
+    font-size: 16px;
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: var(--subtitulo);
+    align-self: center;
+}
+
+.links_navegacao button{
+    background-color: var(--botao);
+    width: 100%;
+    border-radius: 6px;
+    width: 189px;
+    height: 60px;
+    color: var(--background);
+    border: none;
+    font-size: 16px;
+}
+
+.main1{
+    position: relative;
+    display: flex;
+    gap: 20px;
+}
+
+.maintext{
+    margin-top: 144px;
+    margin-left: 54.56px;
+    margin-bottom: 55px;
+    display: block;
+}
+
+.maintext h2{
+    font-family: "Poppins", bold;
+    font-weight: 700;
+    font-size: 60px;
+    line-height: 130%;
+    color: var(--titulo);
+    padding-bottom: 42px;
+}
+
+.maintext h4{
+    font-family: "Inter", "regular";
+    font-weight: 400;
+    font-style: normal;
+    color: #4b5563;
+    font-size: 20px;
+}
+
+.botoesmain1{
+    display: flex;
+    gap: 43.19px;
+    margin-left: 54.56px;
+}
+
+.botoesmain1 button{
+    width: 188.91px;
+    height: 62px;
+    border-radius: 6px;
+    border: none;
+    font-size: 16px;
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+}
+
+#botao2{
+    background-color: var(--botao);
+    color: var(--background);
+}
+
+#botao3{
+    background-color: var(--background);
+    border: 1px solid var(--circulo_N);
+    color: var(--circulo_N);
+}
